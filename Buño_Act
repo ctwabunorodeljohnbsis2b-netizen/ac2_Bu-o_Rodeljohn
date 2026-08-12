@@ -1,0 +1,29 @@
+<?php 
+ 
+   $me = ["name" => "Rodel John T Buño", "age" => "20", "address" => "Tabang Guiguinto Bulacan", "hobbies" => "Reading Manhwa, Watching Movies/Anime", "dreamjob" => "Data Analyst or Baker", "course" => "BSIS", "school" => "Bulacan Polytechnic College"];
+
+echo "<br> Name:   ";
+echo $me['name'];
+
+echo "<br> Age:   ";
+echo $me['age'];
+
+echo "<br> Address:   ";
+echo $me['address'];
+
+echo "<br> Hobbies:   ";
+echo $me['hobbies'];
+
+echo "<br> Dream Job:   ";
+echo $me['dreamjob'];
+
+echo "<br> Course:   ";
+echo $me['course'];
+
+echo "<br> School:   ";
+echo $me['school'];
+
+echo "<br><br>";
+print "I am ".$me['name'].  "      a    ".$me['course']. " student of " .$me['school'];
+
+?>
