@@ -1,29 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Information</title>
+</head>
+
+<body>
+
 <?php 
- 
-   $me = ["name" => "Rodel John T Buño", "age" => "20", "address" => "Tabang Guiguinto Bulacan", "hobbies" => "Reading Manhwa, Watching Movies/Anime", "dreamjob" => "Data Analyst or Baker", "course" => "BSIS", "school" => "Bulacan Polytechnic College"];
 
-echo "<br> Name:   ";
-echo $me['name'];
+$me = ["name" => "Rodel John T Buño", "age" => "20", "address" => "Tabang Guiguinto Bulacan", "hobbies" => "Reading Manhwa, Watching Movies/Anime", "dreamjob" => "Data Analyst or Baker", "course" => "BSIS", "school" => "Bulacan Polytechnic College"];
 
-echo "<br> Age:   ";
-echo $me['age'];
+echo "<hr>";
 
-echo "<br> Address:   ";
-echo $me['address'];
+echo "<br> <b>Name:</b> ";
+echo "<mark>" . $me['name'] . "</mark>";
 
-echo "<br> Hobbies:   ";
-echo $me['hobbies'];
+echo "<br> <b>Age:</b> ";
+echo "<u>" . $me['age'] . "</u>";
 
-echo "<br> Dream Job:   ";
-echo $me['dreamjob'];
+echo "<br> <b>Address:</b> ";
+echo "<i>" . $me['address'] . "</i>";
 
-echo "<br> Course:   ";
-echo $me['course'];
+echo "<br> <b>Hobbies:</b> ";
+echo "<strong>" . $me['hobbies'] . "</strong>";
 
-echo "<br> School:   ";
-echo $me['school'];
+echo "<br> <b>Dream Job:</b> ";
+echo "<mark>" . $me['dreamjob'] . "</mark>";
+
+echo "<br> <b>Course:</b> ";
+echo "<u>" . $me['course'] . "</u>";
+
+echo "<br> <b>School:</b> ";
+echo "<i>" . $me['school'] . "</i>";
 
 echo "<br><br>";
-print "I am ".$me['name'].  "      a    ".$me['course']. " student of " .$me['school'];
+echo "<hr>";
+
+print "I am <b>".$me['name']."</b> a <u>".$me['course']."</u> student of <strong>".$me['school']."</strong>";
+
+echo "<hr>";
 
 ?>
+
+</body>
+</html>
