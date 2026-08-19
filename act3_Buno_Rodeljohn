@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3r</title>
+</head>
+<body>
+
+<?php
+
+$buno_subjects = [
+    "Subject 1" => 85,
+    "Subject 2" => 90,
+    "Subject 3" => 88,
+    "Subject 4" => 86,
+    "Subject 5" => 86
+];
+
+$buno_total = array_sum($buno_subjects);
+$buno_average = $buno_total / count($buno_subjects);
+
+if ($buno_average >= 90) {
+    $buno_grade = "A";
+} elseif ($buno_average >= 80) {
+    $buno_grade = "B";
+} elseif ($buno_average >= 70) {
+    $buno_grade = "C";
+} elseif ($buno_average >= 60) {
+    $buno_grade = "D";
+} else {
+    $buno_grade = "F";
+}
+
+$buno_result = ($buno_average >= 75) ? "Passed" : "Failed";
+
+echo "Name: Rodel John T. Buño<br>";
+echo "Average: " . $buno_average . "<br>";
+echo "Result: " . $buno_result . "<br>";
+echo "Grade: " . $buno_grade;
+
+?>
+
+</body>
+</html>
